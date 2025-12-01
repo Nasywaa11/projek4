@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- URL -->
+        <EditText
+            android:id="@+id/edit_url"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="https://www.google.com/"
+            android:hint="Masukkan URL"
+            android:textSize="18sp"/>
+
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Open Website"
+            android:onClick="openWebsite"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Lokasi -->
+        <EditText
+            android:id="@+id/edit_lokasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Surakarta"
+            android:hint="Masukkan Lokasi"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Open Location"
+            android:onClick="openLocation"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Share Status -->
+        <EditText
+            android:id="@+id/edit_Text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Share status"
+            android:hint="Masukkan Status"
+            android:textSize="18sp"
+            android:layout_marginTop="16dp"/>
+
+        <Button
+            android:id="@+id/button3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Share Text"
+            android:onClick="shareStatus"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
